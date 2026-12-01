@@ -5,6 +5,57 @@
 }
 
 body {
-  background-color: rgba(0, 0, 0, 0.925);
-  color: rgba(255, 255, 255, 0.767);
+  background-color: hsla(0, 0%, 89%, 0.856);
+  font-family: Arial, sans-serif;
+  padding-top: 0.5rem;
+  padding-bottom: 1.5rem;
+}
+
+h1,
+h2,
+h3 {
+  color: rgba(100, 0, 0, 0.952);
+  font-family: "Brush Script MT", sans-serif;
+}
+
+.title,
+h2,
+.home {
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin-bottom: 0.25rem;
+}
+
+img {
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 5rem;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+.description,
+.ingredients,
+.steps,
+a {
+  text-align: justify;
+  margin: auto;
+  width: 30rem;
+}
+
+p,
+ul,
+ol {
+  line-height: 1.5rem;
+}
+
+.steps {
+  margin-bottom: 2rem;
 }
